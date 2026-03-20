@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "weight_logs",
+  "info": {
+    "singularName": "weight-log",
+    "pluralName": "weight-logs",
+    "displayName": "WeightLog"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "weight": {
+      "type": "decimal"
+    },
+    "note": {
+      "type": "string"
+    },
+    "users_permissions_user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user",
+      "inversedBy": "weight_logs"
+    }
+  }
+}
